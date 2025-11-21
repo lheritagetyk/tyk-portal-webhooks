@@ -1,0 +1,24 @@
+{
+  "name": "tyk-portal-webhook-update-key-alias",
+  "version": "1.0.0",
+  "description": "Tyk Portal webhook that updates key alias when credentials are registered",
+  "type": "module",
+  "main": "server-update-alias.js",
+  "scripts": {
+    "start": "node server-update-alias.js",
+    "dev": "node --watch server-update-alias.js"
+  },
+  "keywords": [
+    "tyk",
+    "portal",
+    "webhook",
+    "key",
+    "alias"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
